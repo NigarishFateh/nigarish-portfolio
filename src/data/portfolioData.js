@@ -1,0 +1,431 @@
+export const portfolioData = {
+  personal: {
+    name: 'Nagarash Fateh',
+    initials: 'NF',
+    title: 'Software Engineer | AI Engineer | Full-Stack Developer',
+    location: 'Rawalpindi, Pakistan',
+    availability: 'Open to international remote AI Engineering and Software Engineering roles',
+    email: 'nagarashfateh@gmail.com',
+    social: {
+      github: 'https://github.com/NigarishFateh',
+      githubHandle: 'NigarishFateh',
+      linkedin: 'https://www.linkedin.com/in/nagarash-fateh-247912313/',
+      linkedinLabel: 'Nagarash Fateh',
+      linkedinPlaceholderLabel: 'LinkedIn (Add URL in portfolioData.js)',
+    },
+    headline: 'Building intelligent software, from AI systems to full-stack products.',
+    heroIntro:
+      "I'm Nagarash Fateh, a Software Engineer working across AI-powered applications, backend systems, and full-stack product development. I enjoy turning complex ideas into practical software solutions.",
+    aboutParagraphs: [
+      "I am Nagarash Fateh, a Software Engineer based in Rawalpindi, Pakistan, focused on building practical software across artificial intelligence, web and mobile applications, and emerging technologies.",
+      "With experience spanning full-stack web development, Java Spring Boot backend services, AI-driven workflows, and web and mobile applications, I enjoy bridging clean system architecture with intuitive user experiences.",
+      "Whether designing memory-first retrieval systems, multimodal AI evaluation workflows, or multi-company SaaS platforms, I approach engineering with curiosity, structured problem-solving, and attention to maintainability.",
+    ],
+    focusAreas: [
+      'AI-powered applications & RAG architectures',
+      'Full-stack web & SaaS product engineering',
+      'Backend services, APIs & database systems',
+      'Web & mobile application development',
+    ],
+  },
+
+  nav: [
+    { id: 'about', label: 'About' },
+    { id: 'skills', label: 'Skills' },
+    { id: 'experience', label: 'Experience' },
+    { id: 'projects', label: 'Projects' },
+    { id: 'education', label: 'Education' },
+    { id: 'contact', label: 'Contact' },
+  ],
+
+  skills: [
+    {
+      id: 'languages',
+      title: 'Programming Languages',
+      items: ['C++', 'Java', 'HTML5', 'Python', 'JavaScript', 'CSS', 'PHP'],
+    },
+    {
+      id: 'backend',
+      title: 'Backend',
+      items: ['Spring Boot', 'FastAPI', 'Node.js', 'Microservices', 'JPA', 'REST APIs'],
+    },
+    {
+      id: 'frontend',
+      title: 'Frontend & Mobile',
+      items: ['React.js', 'React Native', 'Vite', 'Expo'],
+    },
+    {
+      id: 'ai',
+      title: 'AI/ML',
+      items: [
+        'TensorFlow',
+        'Deep Learning',
+        'ResNet',
+        'Gemini',
+        'RAG',
+        'OpenAI',
+        'Machine Learning',
+      ],
+    },
+    {
+      id: 'database',
+      title: 'Database',
+      items: [
+        'PostgreSQL',
+        'MongoDB',
+        'Redis',
+        'SQLAlchemy',
+        'MySQL',
+        'SQLite',
+        'ChromaDB',
+        'Firebase',
+        'IndexedDB',
+      ],
+    },
+    {
+      id: 'security',
+      title: 'Security & Systems',
+      items: ['AMSI', 'Threat Scoring', 'Authentication', 'Chrome MV3', 'OAuth/JWT'],
+    },
+    {
+      id: 'devops',
+      title: 'DevOps & Tools',
+      items: [
+        'Docker',
+        'GitHub Actions',
+        'Netlify',
+        'Minikube',
+        'Jenkins',
+        'Kubernetes',
+        'Railway',
+        'Git',
+        'Vercel',
+      ],
+    },
+  ],
+
+  experience: [
+    {
+      id: 'catite',
+      organization: 'CATITE',
+      role: 'Full-Stack Developer',
+      employmentType: 'Remote',
+      location: 'Islamabad, Pakistan',
+      period: 'June 2026 – Present',
+      current: true,
+      description:
+        'Developing and contributing to full-stack software solutions across frontend, backend, APIs, databases, and product features.',
+    },
+    {
+      id: 'microslush',
+      organization: 'Microslush',
+      role: 'Java Spring Boot Developer',
+      employmentType: 'Remote Internship',
+      location: 'Lahore, Pakistan',
+      period: 'June 2026 – Present',
+      current: true,
+      description:
+        'Developing backend services and REST APIs using Java and Spring Boot, with focus on maintainable service architecture and database-driven applications.',
+    },
+    {
+      id: 'inotech',
+      organization: 'InoTech Solutions',
+      role: 'Incubatee',
+      employmentType: 'Contract · On-site',
+      location: 'Rawalpindi, Pakistan',
+      period: 'August 2025 – April 2026',
+      current: false,
+      description:
+        'Selected for 9-month technology incubation and contributed to real-world product development and software engineering initiatives. Worked across application development, debugging, architecture, and delivery in an on-site engineering environment.',
+    },
+    {
+      id: 'aicp-finance',
+      organization: 'Artificial Intelligence Community of Pakistan',
+      role: 'Finance Secretary',
+      employmentType: 'Community Leadership',
+      location: 'Pakistan',
+      period: 'May 2025 – May 2026',
+      current: false,
+      description:
+        'Led financial initiatives and supported community operations for AI education, projects, events, and campus-level technical activities.',
+    },
+    {
+      id: 'aicp-tech',
+      organization: 'Artificial Intelligence Community of Pakistan',
+      role: 'Technical Innovation Team Member',
+      employmentType: 'Technical R&D',
+      location: 'Pakistan',
+      period: 'May 2024 – April 2025',
+      current: false,
+      description:
+        'Built technical projects using Python and R, explored AI/ML models, and contributed to technology-driven innovation initiatives.',
+    },
+  ],
+
+  projects: [
+    {
+      id: 'sensehire',
+      tier: 'primary-featured',
+      previewKey: 'sensehire',
+      name: 'SenseHire — AI Recruitment System',
+      category: 'AI Recruitment | Multimodal AI',
+      date: 'May 2025 – April 2026',
+      status: 'Completed · Final Year Project',
+      statusTone: 'completed',
+      badge: 'Final Year Project · Grade A',
+      description:
+        'Built an AI-assisted recruitment and interview platform for candidate evaluation using facial expressions, speech, text, and behavioral signals.',
+      achievement:
+        'Received an A grade for SenseHire, developed in collaboration with InoTech Solutions.',
+      disclaimer:
+        'Designed to surface structured behavioral insights in support of human reviewers; AI emotion signals are assistive indicators rather than a definitive or scientifically conclusive measure of candidate suitability.',
+      features: [
+        'Facial Emotion Recognition (FER)',
+        'Speech Emotion Recognition (SER)',
+        'Text Emotion Recognition (TER)',
+        'Emotion timelines',
+        'Empathy scoring',
+        'AI behavioral insights',
+        'Candidate evaluation and interview workflows',
+      ],
+      tags: [
+        'Multimodal AI',
+        'Facial Emotion Recognition',
+        'Speech Emotion Recognition',
+        'Text Emotion Recognition',
+        'Empathy Scoring',
+        'Behavioral Insights',
+      ],
+      liveUrl: 'https://sensehire.eris-innovations.com/',
+      // Replace null with the GitHub repository URL when available
+      githubUrl: null,
+    },
+    {
+      id: 'mailflow',
+      tier: 'featured',
+      previewKey: 'mailflow',
+      name: 'MailFlow — Full-Stack Email Marketing Platform',
+      category: 'Full-Stack SaaS | Email Marketing',
+      date: 'September 2026 – October 2026',
+      status: 'Completed · Deployed',
+      statusTone: 'completed',
+      badge: 'Full-Stack SaaS',
+      description:
+        'Developed and deployed a full-stack, multi-company email marketing platform.',
+      features: [
+        'Email campaign management',
+        'Automated workflows',
+        'Contact segmentation & analytics',
+        'Email deliverability with Amazon SES & Listmonk integration',
+        'CSV/Excel and Google Sheets imports',
+        'AI-powered email content generation using Google Gemini',
+        'SMS marketing with a mock provider',
+        'Role-based access control & security management',
+        'Database migrations, automated backups & Ubuntu server deployment',
+      ],
+      tags: [
+        'Next.js',
+        'NestJS',
+        'TypeScript',
+        'PostgreSQL',
+        'Redis',
+        'Docker',
+        'Amazon SES',
+        'Listmonk',
+        'Google Gemini',
+      ],
+      liveUrl: 'https://mailflow.microslush.com/',
+      // Replace null with the GitHub repository URL when available
+      githubUrl: null,
+    },
+    {
+      id: 'mysahbi',
+      tier: 'featured',
+      previewKey: 'mysahbi',
+      name: 'MySahbi / FriendBot — AI Companion',
+      category: 'AI Companion | Conversational RAG',
+      date: 'January 2025 – June 2025',
+      status: 'Completed',
+      statusTone: 'completed',
+      badge: 'Memory-First RAG',
+      description:
+        'Built an AI companion platform centered on conversational continuity, long-term/semantic memory, personalization, emotional intelligence, proactive interaction, notifications, and crisis detection.',
+      architecture:
+        'Designed a memory-first RAG architecture combining short-term conversational context, PostgreSQL persistence, ChromaDB semantic retrieval, and a modular Memory Manager.',
+      features: [
+        'Conversational continuity',
+        'Long-term and semantic memory',
+        'Personalization & emotional intelligence',
+        'Proactive interaction & notifications',
+        'Crisis detection',
+        'Memory-first RAG architecture',
+        'PostgreSQL persistence & ChromaDB semantic retrieval',
+        'Modular Memory Manager',
+      ],
+      tags: [
+        'RAG',
+        'PostgreSQL',
+        'ChromaDB',
+        'Memory Manager',
+        'Semantic Retrieval',
+        'Crisis Detection',
+      ],
+      liveUrl: 'https://mysahbi.com/',
+      // Replace null with the GitHub repository URL when available
+      githubUrl: null,
+    },
+    {
+      id: 'company-intelligence',
+      tier: 'other',
+      previewKey: 'company-intelligence',
+      name: 'Company Intelligence & Web Scraping Platform',
+      category: 'Browser Extension | Data & Microservices',
+      date: 'July 2026 – Present',
+      status: 'Ongoing Development',
+      statusTone: 'ongoing',
+      badge: 'Ongoing Development',
+      description:
+        'Developing a Chrome MV3 extension for worldwide company discovery and lead intelligence, integrating with Spring Boot microservices for automated search, scraping, aggregation, and export.',
+      dataSources: ['Company websites', 'GitHub', 'Google News', 'Google Maps', 'Additional web sources'],
+      features: [
+        'Worldwide company discovery & lead intelligence',
+        'Chrome MV3 extension integrated with Spring Boot microservices',
+        'Parallel and asynchronous scraping',
+        'Data normalization, deduplication, validation & enrichment',
+        'Structured export functionality',
+      ],
+      tags: [
+        'Chrome MV3',
+        'Spring Boot',
+        'Microservices',
+        'Async Scraping',
+        'Data Enrichment',
+        'Lead Intelligence',
+      ],
+      liveUrl: null,
+      // Replace null with the GitHub repository URL when available
+      githubUrl: null,
+    },
+    {
+      id: 'personasync',
+      tier: 'other',
+      previewKey: 'personasync',
+      name: 'PersonaSync AI — Privacy-First AI Communication Extension',
+      category: 'AI Communication | Browser Extension | Privacy-Focused AI',
+      date: 'May 2025 – June 2025',
+      status: 'Concept / Prototype',
+      statusTone: 'concept',
+      badge: 'Concept / Prototype',
+      description:
+        'Developed a Chrome extension concept for personalized AI-assisted replies across WhatsApp Web, Discord, Google Chat, and Instagram DMs.',
+      features: [
+        'Personalized AI-assisted message composition',
+        'Contextual reply suggestions across messaging platforms',
+        'Designed for WhatsApp Web, Discord, Google Chat, and Instagram DMs',
+        'Privacy-focused browser extension concept',
+      ],
+      tags: [
+        'Chrome Extension',
+        'Privacy-Focused AI',
+        'Contextual Replies',
+        'WhatsApp Web',
+        'Discord',
+        'Google Chat',
+        'Instagram DMs',
+      ],
+      liveUrl: null,
+      // Replace null with the GitHub repository URL when available
+      githubUrl: null,
+    },
+    {
+      id: 'connectify',
+      tier: 'other',
+      previewKey: 'connectify',
+      name: 'Connectify — Social Communication Platform',
+      category: 'Social Communication | Product & Community Growth',
+      date: 'June 2026 – Present',
+      status: 'Active Product · Product & Growth',
+      statusTone: 'ongoing',
+      badge: 'Product & Community',
+      description:
+        'Promoted a social communication product with an early active community, supporting product positioning, launch messaging, social content, community outreach, and growth campaigns.',
+      features: [
+        'Product positioning & launch messaging',
+        'Social content creation & product-led campaigns',
+        'Community outreach across Instagram and LinkedIn',
+        'Engagement across WhatsApp groups and university/community networks',
+      ],
+      tags: [
+        'Product Positioning',
+        'Launch Messaging',
+        'Community Outreach',
+        'Growth Campaigns',
+        'Product-Led Growth',
+      ],
+      liveUrl: 'https://myconnectify.co/',
+      // Replace null with the GitHub repository URL when available
+      githubUrl: null,
+    },
+  ],
+
+  education: {
+    degree: 'Bachelor of Science in Software Engineering',
+    institution: 'Riphah International University',
+    location: 'Islamabad, Pakistan',
+    period: '19 September 2022 – 20 April 2026',
+    relevantAreas: [
+      'Software Engineering',
+      'Computer Science',
+      'Programming',
+      'Databases',
+      'Web and Mobile Development',
+      'AI/ML',
+      'Software Design',
+      'Project Management',
+    ],
+  },
+
+  certifications: [
+    {
+      id: 'ibm-present',
+      title: 'Present with Purpose',
+      issuer: 'IBM',
+      date: 'May 2023',
+      mode: 'Online',
+    },
+    {
+      id: 'google-figma',
+      title: 'Create High Fidelity Designs and Prototypes in Figma',
+      issuer: 'Google',
+      date: 'May 2024',
+      mode: 'Online',
+    },
+  ],
+
+  achievements: [
+    {
+      id: 'sensehire-grade',
+      title: 'Grade A Final Year Project — SenseHire',
+      description:
+        'Received an A grade for my Final Year Project, SenseHire, developed in collaboration with InoTech Solutions.',
+    },
+    {
+      id: 'multimodal-ai',
+      title: 'Multimodal AI Behavioral Workflows',
+      description:
+        'Implemented multimodal AI workflows combining facial, speech, and textual signals for candidate assessment and behavioral insights.',
+    },
+    {
+      id: 'memory-rag',
+      title: 'Memory-First Conversational AI Architecture',
+      description:
+        'Designed memory-first conversational AI using RAG, semantic retrieval, vector databases, persistent conversation history, and personality modeling.',
+    },
+    {
+      id: 'technical-rd',
+      title: 'Human-Centered AI & Technical R&D',
+      description:
+        'Contributed to technical R&D involving emotion datasets, AI chatbots, loneliness/emotional intelligence research, human-centered AI, and cybersecurity.',
+    },
+  ],
+}
