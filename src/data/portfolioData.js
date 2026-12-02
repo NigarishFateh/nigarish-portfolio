@@ -111,8 +111,8 @@ export const portfolioData = {
       role: 'Full-Stack Developer',
       employmentType: 'Remote',
       location: 'Islamabad, Pakistan',
-      period: 'June 2026 – Present',
-      current: true,
+      period: 'June 2026 – October 2026',
+      current: false,
       description:
         'Developing and contributing to full-stack software solutions across frontend, backend, APIs, databases, and product features.',
     },
@@ -122,8 +122,8 @@ export const portfolioData = {
       role: 'Java Spring Boot Developer',
       employmentType: 'Remote Internship',
       location: 'Lahore, Pakistan',
-      period: 'June 2026 – Present',
-      current: true,
+      period: 'June 2026 – September 2026',
+      current: false,
       description:
         'Developing backend services and REST APIs using Java and Spring Boot, with focus on maintainable service architecture and database-driven applications.',
     },
@@ -197,8 +197,7 @@ export const portfolioData = {
         'Behavioral Insights',
       ],
       liveUrl: 'https://sensehire.eris-innovations.com/',
-      // Replace null with the GitHub repository URL when available
-      githubUrl: null,
+      githubUrl: 'https://github.com/NigarishFateh/SenseHire',
     },
     {
       id: 'mailflow',
@@ -235,8 +234,7 @@ export const portfolioData = {
         'Google Gemini',
       ],
       liveUrl: 'https://mailflow.microslush.com/',
-      // Replace null with the GitHub repository URL when available
-      githubUrl: null,
+      githubUrl: 'https://github.com/NigarishFateh/email-marketing-platform',
     },
     {
       id: 'mysahbi',
@@ -271,8 +269,7 @@ export const portfolioData = {
         'Crisis Detection',
       ],
       liveUrl: 'https://mysahbi.com/',
-      // Replace null with the GitHub repository URL when available
-      githubUrl: null,
+
     },
     {
       id: 'company-intelligence',
@@ -303,8 +300,7 @@ export const portfolioData = {
         'Lead Intelligence',
       ],
       liveUrl: null,
-      // Replace null with the GitHub repository URL when available
-      githubUrl: null,
+      githubUrl: 'https://github.com/NigarishFateh/DataScraperPlatform',
     },
     {
       id: 'personasync',
@@ -334,8 +330,7 @@ export const portfolioData = {
         'Instagram DMs',
       ],
       liveUrl: null,
-      // Replace null with the GitHub repository URL when available
-      githubUrl: null,
+      githubUrl: 'https://github.com/NigarishFateh/PersonaSync-AI-Extension',
     },
     {
       id: 'connectify',
@@ -363,8 +358,7 @@ export const portfolioData = {
         'Product-Led Growth',
       ],
       liveUrl: 'https://myconnectify.co/',
-      // Replace null with the GitHub repository URL when available
-      githubUrl: null,
+      githubUrl: 'https://github.com/NigarishFateh/Connectify',
     },
   ],
 
@@ -398,6 +392,32 @@ export const portfolioData = {
       title: 'Create High Fidelity Designs and Prototypes in Figma',
       issuer: 'Google',
       date: 'May 2024',
+      mode: 'Online',
+    }, {
+      id: 'acknowledgement',
+      title: 'Certificate of Acknowledgement as Lead Photographer',
+      issuer: 'AICP',
+      date: 'April 2025',
+      mode: 'In-person',
+    },
+    {
+      id: 'riphah',
+      title: 'Statistics and Probability',
+      issuer: 'Riphah International University',
+      date: '2023',
+      mode: 'In-person',
+    }, {
+      id: 'ibm-present',
+      title: 'Introduction to Software Engineering',
+      issuer: 'IBM',
+      date: 'June 2023',
+      mode: 'Online',
+    },
+    {
+      id: 'ibm-presents',
+      title: 'Effective Presentations',
+      issuer: 'IBM',
+      date: 'May 2023',
       mode: 'Online',
     },
   ],
